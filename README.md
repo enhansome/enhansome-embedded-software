@@ -78,18 +78,18 @@ Permanent URL to this list: <https://github.com/iDoka/awesome-embedded-software>
 
 ## Common
 
-* [ETLCPP](https://github.com/ETLCPP/etl) ⭐ 3,178 | 🐛 76 | 🌐 C++ | 📅 2026-11-27 - Embedded Template Library where the user can declare the size, or maximum size of any object upfront.
-* [sc](https://github.com/tezc/sc) ⭐ 2,579 | 🐛 3 | 🌐 C | 📅 2026-07-18 - Portable, stand-alone C libraries and data structures (C99).
+* [ETLCPP](https://github.com/ETLCPP/etl) ⭐ 3,182 | 🐛 76 | 🌐 C++ | 📅 2026-12-02 - Embedded Template Library where the user can declare the size, or maximum size of any object upfront.
+* [sc](https://github.com/tezc/sc) ⭐ 2,580 | 🐛 3 | 🌐 C | 📅 2026-07-18 - Portable, stand-alone C libraries and data structures (C99).
 * [Collection of miscellaneous portable C snippets](https://github.com/nemequ/portable-snippets) ⭐ 780 | 🐛 22 | 🌐 C | 📅 2024-01-16 - Collection of miscellaneous portable C snippets.
-* [Embedded Artistry's libc](https://github.com/embeddedartistry/libc) ⭐ 662 | 🐛 34 | 🌐 C | 📅 2026-03-17 - A stripped-down C standard library implementation targeted for microcontroller-based embedded systems. Reduced set of functionality (due to embedded nature). Chosen for portability and quick bringup.
+* [Embedded Artistry's libc](https://github.com/embeddedartistry/libc) ⭐ 663 | 🐛 34 | 🌐 C | 📅 2026-03-17 - A stripped-down C standard library implementation targeted for microcontroller-based embedded systems. Reduced set of functionality (due to embedded nature). Chosen for portability and quick bringup.
 * [embxx](https://github.com/arobenko/embxx) ⭐ 296 | 🐛 9 | 🌐 C++ | 📅 2019-12-08 - Embedded C++ Library.
 * [ctl](https://github.com/rurban/ctl) ⭐ 293 | 🐛 0 | 🌐 C | 📅 2026-09-25 - C Container Template Library. There is a fast compiling, type safe, header only, template-like container library for ISO C99/C11.
 * [µClibc-ng](https://github.com/wbx-github/uclibc-ng) ⭐ 217 | 🐛 0 | 🌐 C | 📅 2026-11-30 - Embedded C Library.
-* [wiselib](https://github.com/ibr-alg/wiselib) ⭐ 128 | 🐛 15 | 🌐 C | 📅 2014-08-26 - Generic algorithms library for heterogeneous, distributed, embedded systems.
+* [wiselib](https://github.com/ibr-alg/wiselib) ⭐ 129 | 🐛 15 | 🌐 C | 📅 2014-08-26 - Generic algorithms library for heterogeneous, distributed, embedded systems.
 * [embedded-libs](https://github.com/MaJerle/embedded-libs) ⭐ 61 | 🐛 0 | 🌐 C | 📅 2020-01-02 - Libraries for embedded software (mainly for STM32).
 * [HWlib](https://github.com/wovo/hwlib) ⭐ 59 | 🐛 3 | 🌐 C++ | 📅 2021-11-22 - C++ OO micro-controller library for close-to-the-hardware programming.
 * [MicroTBX](https://github.com/feaser/microtbx) ⭐ 41 | 🐛 0 | 🌐 C | 📅 2026-08-24 - Open source Microcontroller ToolBoX consisting of software components commonly needed in embedded software applications. MicroTBX is written in the C programming language (C99) with MISRA compliance in mind.
-* [FSMLang](https://github.com/FSMLang/FSMLang) ⭐ 11 | 🐛 18 | 🌐 C | 📅 2026-12-01 - State machine description language with C language generator. Supports flat and hierarchical machines and event subsystem.
+* [FSMLang](https://github.com/FSMLang/FSMLang) ⭐ 11 | 🐛 19 | 🌐 C | 📅 2026-12-02 - State machine description language with C language generator. Supports flat and hierarchical machines and event subsystem.
 * [umlibc](https://github.com/rhempel/umlibc) ⭐ 9 | 🐛 0 | 🌐 C | 📅 2024-12-08 - A bare-bones libc for memory constrained systems.
 * [util.embedded](https://github.com/malachib/util.embedded) ⚠️ Archived - Useful support code for embedded development.
 * [eFLL](https://github.com/zerokol/eFLL) ⭐ 0 | 🐛 0 | 📅 2026-01-22 - Embedded Fuzzy Logic Library is a standard library for Embedded Systems.
@@ -98,10 +98,10 @@ Permanent URL to this list: <https://github.com/iDoka/awesome-embedded-software>
 
 ### Memory management
 
-* [umm\_malloc](https://github.com/rhempel/umm_malloc) ⭐ 489 | 🐛 6 | 🌐 C | 📅 2026-06-25 - Memory Manager For Small(ish) Microprocessors.
-* [lwmem](https://github.com/MaJerle/lwmem) ⭐ 466 | 🐛 1 | 🌐 C | 📅 2026-11-29 - Lightweight dynamic memory manager library for embedded systems with memory constraints. It implements malloc, calloc, realloc and free functions.
-* [o1heap](https://github.com/pavel-kirienko/o1heap) ⭐ 427 | 🐛 4 | 🌐 C++ | 📅 2026-02-09 - A highly deterministic constant-complexity memory allocator designed for hard real-time high-integrity embedded systems.
-* [libmemory](https://github.com/embeddedartistry/libmemory) ⭐ 285 | 🐛 8 | 🌐 C | 📅 2026-01-21 - Memory management library with implementations for malloc(), free(), and other useful memory management functions.
+* [umm\_malloc](https://github.com/rhempel/umm_malloc) ⭐ 490 | 🐛 6 | 🌐 C | 📅 2026-06-25 - Memory Manager For Small(ish) Microprocessors.
+* [lwmem](https://github.com/MaJerle/lwmem) ⭐ 467 | 🐛 1 | 🌐 C | 📅 2026-11-29 - Lightweight dynamic memory manager library for embedded systems with memory constraints. It implements malloc, calloc, realloc and free functions.
+* [o1heap](https://github.com/pavel-kirienko/o1heap) ⭐ 429 | 🐛 4 | 🌐 C++ | 📅 2026-02-09 - A highly deterministic constant-complexity memory allocator designed for hard real-time high-integrity embedded systems.
+* [libmemory](https://github.com/embeddedartistry/libmemory) ⭐ 286 | 🐛 8 | 🌐 C | 📅 2026-01-21 - Memory management library with implementations for malloc(), free(), and other useful memory management functions.
 
 ### Buffers
 
@@ -110,7 +110,7 @@ Permanent URL to this list: <https://github.com/iDoka/awesome-embedded-software>
 
 ### Ring Buffer
 
-* [LwRB](https://github.com/MaJerle/lwrb) ⭐ 1,561 | 🐛 1 | 🌐 C | 📅 2026-11-29 - Lightweight generic ring buffer manager library.
+* [LwRB](https://github.com/MaJerle/lwrb) ⭐ 1,564 | 🐛 1 | 🌐 C | 📅 2026-11-29 - Lightweight generic ring buffer manager library.
 * [lfbb](https://github.com/DNedic/lfbb) ⭐ 122 | 🐛 0 | 🌐 C++ | 📅 2026-05-20 - Lock-free bipartite buffer, a variant of the ring buffer which can always provide contigous space inside the buffer for reading, writing or modifying the data in-place.
 * [RingBuffer](https://github.com/wizard97/ArduinoRingBuffer) ⭐ 117 | 🐛 5 | 🌐 C | 📅 2020-10-24 - Simple Interrupt Safe Ring (Circular) Buffer Queuing Library for Embedded platforms.
 
@@ -122,10 +122,10 @@ Permanent URL to this list: <https://github.com/iDoka/awesome-embedded-software>
 
 ### Filesystems
 
-* [littlefs](https://github.com/littlefs-project/littlefs) ⭐ 7,039 | 🐛 652 | 🌐 C | 📅 2026-11-16 - Little fail-safe filesystem designed for microcontrollers.
+* [littlefs](https://github.com/littlefs-project/littlefs) ⭐ 7,040 | 🐛 653 | 🌐 C | 📅 2026-11-16 - Little fail-safe filesystem designed for microcontrollers.
 * [SdFat](https://github.com/greiman/SdFat) ⭐ 1,216 | 🐛 245 | 🌐 C++ | 📅 2025-08-13 - Arduino FAT16/FAT32 exFAT Library.
 * [lwext4](https://github.com/gkostka/lwext4) ⭐ 605 | 🐛 17 | 🌐 C | 📅 2026-11-21 - An ext2/ext3/ext4 filesystem library for microcontrollers.
-* [LevelX](https://github.com/azure-rtos/levelx) ⭐ 155 | 🐛 30 | 🌐 C | 📅 2026-10-24 - Provides Flash Wear Leveling for FileX and Stand Alone purposes.
+* [LevelX](https://github.com/azure-rtos/levelx) ⭐ 156 | 🐛 30 | 🌐 C | 📅 2026-10-24 - Provides Flash Wear Leveling for FileX and Stand Alone purposes.
 * [uC-FS](https://github.com/weston-embedded/uC-FS) ⭐ 110 | 🐛 5 | 🌐 C | 📅 2021-05-20 - Compact, reliable, high-performance, and thread-safe embedded file system for microprocessors, microcontrollers, and DSPs. An optional journaling component provides fail-safe operation while maintaining FAT compatibility.
 * [fat32](https://github.com/strawberryhacker/fat32) ⭐ 106 | 🐛 0 | 🌐 C | 📅 2025-04-03 - Lighweight FAT32 file system written in C with no thirdparty dependencies. It requires a small port which provide functions for initializing, reading and writing to the MSD.
 * [fat\_io\_lib](https://github.com/ultraembedded/fat_io_lib) ⭐ 79 | 🐛 6 | 🌐 C | 📅 2019-04-23 - Small footprint, low dependency, C code implementation of a FAT16 & FAT32 driver.
@@ -137,7 +137,7 @@ Permanent URL to this list: <https://github.com/iDoka/awesome-embedded-software>
 
 ### Data Bases
 
-* [FlashDB](https://github.com/armink/FlashDB) ⭐ 2,900 | 🐛 197 | 🌐 C | 📅 2026-11-16 - Ultra-lightweight database that supports key-value and time series data.
+* [FlashDB](https://github.com/armink/FlashDB) ⭐ 2,902 | 🐛 197 | 🌐 C | 📅 2026-11-16 - Ultra-lightweight database that supports key-value and time series data.
 * [UnQLite](https://github.com/symisc/unqlite) ⭐ 2,322 | 🐛 26 | 🌐 C | 📅 2026-11-02 - Embedded NoSQL, Transactional Database Engine.
 * [Vedis](https://github.com/symisc/vedis) ⭐ 561 | 🐛 2 | 🌐 C | 📅 2021-11-25 - Embedded Implementation of Redis (an embeddable datastore C library built with over 70 commands similar in concept to Redis but without the networking layer since Vedis run in the same process of the host application).
 * [PureDB](https://github.com/jedisct1/PureDB) ⭐ 38 | 🐛 0 | 🌐 C | 📅 2026-06-25 - Portable and tiny set of libraries for creating and reading constant databases.
@@ -145,13 +145,13 @@ Permanent URL to this list: <https://github.com/iDoka/awesome-embedded-software>
 
 ### Flash Memory
 
-* [EasyFlash](https://github.com/armink/EasyFlash#1-introduction) ⭐ 2,385 | 🐛 62 | 🌐 C | 📅 2025-03-14 - Lightweight embedded flash memory library.
+* [EasyFlash](https://github.com/armink/EasyFlash#1-introduction) ⭐ 2,387 | 🐛 62 | 🌐 C | 📅 2025-03-14 - Lightweight embedded flash memory library.
 * [FlashAlgo](https://github.com/pyocd/FlashAlgo) ⭐ 179 | 🐛 17 | 🌐 C | 📅 2023-09-01 - Framework for building Arm Cortex-M "FLM" style flash programming algorithms.
 * [FCB](https://docs.zephyrproject.org/latest/services/storage/fcb/fcb.html) - Flash Circular Buffer provides an abstraction through which you can treat flash like a FIFO.
 
 ## Protocols
 
-* [nanoPB](https://github.com/nanopb/nanopb) ⭐ 5,621 | 🐛 76 | 🌐 C | 📅 2026-11-19 - Small code-size Protocol Buffers implementation in ANSI C. It is especially suitable for use in microcontrollers, but fits any memory restricted system.
+* [nanoPB](https://github.com/nanopb/nanopb) ⭐ 5,623 | 🐛 76 | 🌐 C | 📅 2026-11-19 - Small code-size Protocol Buffers implementation in ANSI C. It is especially suitable for use in microcontrollers, but fits any memory restricted system.
 * [nanoMODBUS](https://github.com/debevv/nanoMODBUS) ⭐ 949 | 🐛 45 | 🌐 C | 📅 2026-02-01 - A compact MODBUS RTU/TCP C library for embedded/microcontrollers.
 * [TinyFrame](https://github.com/MightyPork/TinyFrame) ⭐ 438 | 🐛 10 | 🌐 C | 📅 2022-08-26 - Simple library for building and parsing data frames for serial interfaces (like UART / RS232).
 * [rcobs](https://github.com/Dirbaio/rcobs) ⭐ 16 | 🐛 0 | 🌐 Rust | 📅 2021-04-16 - Reverse-COBS encoding (rCOBS) is a variant of [COBS encoding](https://en.wikipedia.org/wiki/Consistent_Overhead_Byte_Stuffing) designed to allow encoding with zero lookahead.
@@ -179,10 +179,10 @@ Permanent URL to this list: <https://github.com/iDoka/awesome-embedded-software>
 
 ### Web Server
 
-* [mongoose](https://github.com/cesanta/mongoose) ⭐ 13,163 | 🐛 4 | 🌐 C | 📅 2026-11-30 - Embedded Web Server and Embedded Networking Library. It implements event-driven non-blocking APIs for TCP, UDP, HTTP, WebSocket, MQTT.
+* [mongoose](https://github.com/cesanta/mongoose) ⭐ 13,163 | 🐛 2 | 🌐 C | 📅 2026-12-02 - Embedded Web Server and Embedded Networking Library. It implements event-driven non-blocking APIs for TCP, UDP, HTTP, WebSocket, MQTT.
 * [libevhtp](https://github.com/criticalstack/libevhtp) ⚠️ Archived - Extremely-fast and secure embedded HTTP servers with ease.
 * [libμhttpd](https://github.com/zhaojh329/libuhttpd) ⭐ 433 | 🐛 7 | 🌐 C | 📅 2026-10-13 - Very flexible, lightweight and fully asynchronous HTTP server library based on libev and http-parser.
-* [sandbird](https://github.com/rxi/sandbird) ⭐ 224 | 🐛 5 | 🌐 C | 📅 2019-10-27 - Tiny (800sloc) embeddable HTTP server written in C89.
+* [sandbird](https://github.com/rxi/sandbird) ⭐ 225 | 🐛 5 | 🌐 C | 📅 2019-10-27 - Tiny (800sloc) embeddable HTTP server written in C89.
 
 ### MQTT
 
@@ -209,7 +209,7 @@ Permanent URL to this list: <https://github.com/iDoka/awesome-embedded-software>
 
 #### AT command parser
 
-* [LwESP](https://github.com/MaJerle/lwesp) ⭐ 565 | 🐛 8 | 🌐 C | 📅 2026-11-29 - Lightweight ESP AT commands parser library to communicate with ESP8266 or ESP32 Wi-Fi module using AT commands.
+* [LwESP](https://github.com/MaJerle/lwesp) ⭐ 566 | 🐛 8 | 🌐 C | 📅 2026-11-29 - Lightweight ESP AT commands parser library to communicate with ESP8266 or ESP32 Wi-Fi module using AT commands.
 * [cAT](https://github.com/marcinbor85/cAT) ⭐ 495 | 🐛 14 | 🌐 C | 📅 2023-12-20 - Plain C library for parsing AT commands for use in host devices.
 * [ATParser](https://github.com/ARMmbed/ATParser) ⭐ 39 | 🐛 9 | 🌐 C++ | 📅 2019-10-29 - An mbed-os compatible AT command parser.
 * [atcommander](https://github.com/malachi-iot/atcommander) ⚠️ Archived - Portable C++ library for sending AT commands and parsing their responses.
@@ -218,10 +218,10 @@ Permanent URL to this list: <https://github.com/iDoka/awesome-embedded-software>
 
 #### Various protocols
 
-* [libCoAP](https://github.com/obgm/libcoap) ⭐ 924 | 🐛 59 | 🌐 C | 📅 2026-11-30 - C implementation of a lightweight application-protocol for devices that are constrained their resources such as computing power, RF range, memory, bandwidth, or network packet sizes. This protocol, CoAP, is standardized by the IETF as RFC 7252.
-* [lwpkt](https://github.com/MaJerle/lwpkt) ⭐ 389 | 🐛 3 | 🌐 C | 📅 2026-11-29 - Lightweight packet protocol structure for multi-device communication focused on RS-485.
+* [libCoAP](https://github.com/obgm/libcoap) ⭐ 925 | 🐛 58 | 🌐 C | 📅 2026-12-02 - C implementation of a lightweight application-protocol for devices that are constrained their resources such as computing power, RF range, memory, bandwidth, or network packet sizes. This protocol, CoAP, is standardized by the IETF as RFC 7252.
+* [lwpkt](https://github.com/MaJerle/lwpkt) ⭐ 390 | 🐛 3 | 🌐 C | 📅 2026-11-29 - Lightweight packet protocol structure for multi-device communication focused on RS-485.
 * [MIN](https://github.com/min-protocol/min) ⭐ 286 | 🐛 25 | 🌐 Python | 📅 2024-01-30 - Microcontroller Interconnect Network protocol version 2.0.
-* [lwow](https://github.com/MaJerle/lwow) ⭐ 281 | 🐛 1 | 🌐 C | 📅 2026-11-29 - Lightweight onewire protocol library optimized for UART hardware on embedded systems.
+* [lwow](https://github.com/MaJerle/lwow) ⭐ 282 | 🐛 1 | 🌐 C | 📅 2026-11-29 - Lightweight onewire protocol library optimized for UART hardware on embedded systems.
 * [panStamp-SWAP](https://github.com/panStamp/swap) ⭐ 23 | 🐛 1 | 🌐 C++ | 📅 2017-07-12 - Simple Wireless Abstract Protocol for any existing ISM radio.
 * [panStamp-uSWAP](https://github.com/panStamp/uswap) ⭐ 5 | 🐛 0 | 🌐 C++ | 📅 2016-02-08 - Micro SWAP stack for MCU's connected via UART.
 * [Servomotor](https://github.com/tomrodinger/Servomotor_Arduino_Library) ⭐ 0 | 🐛 0 | 🌐 C++ | 📅 2026-11-12 - Arduino/C++ library for integrated closed-loop servomotors (motor, driver, controller and encoder in one body) that share one RS-485 bus, on ESP32, SAMD, RP2040, STM32, Renesas and AVR.
@@ -236,12 +236,12 @@ Permanent URL to this list: <https://github.com/iDoka/awesome-embedded-software>
 
 ### DSP and Filtering
 
-* [liquid-dsp](https://github.com/jgaeddert/liquid-dsp) ⭐ 2,342 | 🐛 167 | 🌐 C | 📅 2026-11-30 - Digital signal processing library for software-defined radios.
-* [KISS FFT](https://github.com/mborgerding/kissfft) ⭐ 2,012 | 🐛 50 | 🌐 C | 📅 2026-11-18 - Mixed-radix Fast Fourier Transform based up on the principle, "Keep It Simple, Stupid".
-* [CMSIS-DSP](https://github.com/ARM-software/CMSIS-DSP) ⭐ 1,143 | 🐛 75 | 🌐 C | 📅 2026-11-19 - Embedded compute library for Cortex-M and Cortex-A.
+* [liquid-dsp](https://github.com/jgaeddert/liquid-dsp) ⭐ 2,347 | 🐛 167 | 🌐 C | 📅 2026-11-30 - Digital signal processing library for software-defined radios.
+* [KISS FFT](https://github.com/mborgerding/kissfft) ⭐ 2,013 | 🐛 50 | 🌐 C | 📅 2026-11-18 - Mixed-radix Fast Fourier Transform based up on the principle, "Keep It Simple, Stupid".
+* [CMSIS-DSP](https://github.com/ARM-software/CMSIS-DSP) ⭐ 1,144 | 🐛 79 | 🌐 C | 📅 2026-11-19 - Embedded compute library for Cortex-M and Cortex-A.
 * [iir1](https://github.com/berndporr/iir1) ⭐ 785 | 🐛 0 | 🌐 C++ | 📅 2026-10-29 - DSP IIR realtime filter library written in C++.
-* [pocketfft](https://github.com/mreineck/pocketfft) ⭐ 167 | 🐛 6 | 🌐 C++ | 📅 2026-10-19 - Heavily modified implementation of FFTPack.
-* [kalman-clib](https://github.com/sunsided/kalman-clib) ⭐ 146 | 🐛 0 | 🌐 C | 📅 2026-06-09 - Microcontroller targeted naive Kalman filter implementation in pure C.
+* [pocketfft](https://github.com/mreineck/pocketfft) ⭐ 168 | 🐛 7 | 🌐 C++ | 📅 2026-12-01 - Heavily modified implementation of FFTPack.
+* [kalman-clib](https://github.com/sunsided/kalman-clib) ⭐ 147 | 🐛 0 | 🌐 C | 📅 2026-06-09 - Microcontroller targeted naive Kalman filter implementation in pure C.
 * [SigLib](https://github.com/Numerix-DSP/siglib) ⭐ 110 | 🐛 0 | 🌐 C | 📅 2026-11-19 - Digital Signal Processing and Machine Learning Library (x86, Cortex-A and Cortex-M, RISC-V, DSPs from TI, ADI etc).
 * [lsp-dsp-lib](https://github.com/lsp-plugins/lsp-dsp-lib) ⭐ 96 | 🐛 0 | 🌐 C++ | 📅 2026-11-24 - DSP library for digital signal processing provides set of functions that perform SIMD-optimized computing on several hardware architectures. All functions currently operate on IEEE-754 single-precision floating-point numbers.
 * [minfft](https://github.com/aimukhin/minfft) ⭐ 53 | 🐛 0 | 🌐 C | 📅 2025-08-11 - Small and fast Discrete Fourier Transform library.
@@ -262,8 +262,8 @@ Artificial Intelligence and Machine Learning
 
 * [μTensor](https://github.com/uTensor/uTensor) ⭐ 1,936 | 🐛 56 | 🌐 C++ | 📅 2025-05-10 - TinyML AI inference library.
 * [nnom](https://github.com/majianjia/nnom) ⭐ 1,170 | 🐛 89 | 🌐 C | 📅 2024-04-08 - Neural Network on Microcontroller (NNoM) is a high-level inference Neural Network library specifically for microcontrollers.
-* [TinyMaix](https://github.com/sipeed/TinyMaix) ⭐ 1,080 | 🐛 23 | 🌐 C | 📅 2025-02-05 - A tiny inference Neural Network library specifically for microcontrollers (TinyML). Designed to follow the rule: Easy-to-Use > Portable > Speed > Space.
-* [libonnx](https://github.com/xboot/libonnx) ⭐ 657 | 🐛 15 | 🌐 C | 📅 2026-07-07 - Lightweight, portable pure C99 onnx inference engine for embedded devices with hardware acceleration support.
+* [TinyMaix](https://github.com/sipeed/TinyMaix) ⭐ 1,081 | 🐛 23 | 🌐 C | 📅 2025-02-05 - A tiny inference Neural Network library specifically for microcontrollers (TinyML). Designed to follow the rule: Easy-to-Use > Portable > Speed > Space.
+* [libonnx](https://github.com/xboot/libonnx) ⭐ 658 | 🐛 15 | 🌐 C | 📅 2026-07-07 - Lightweight, portable pure C99 onnx inference engine for embedded devices with hardware acceleration support.
 * [Cranium](https://github.com/100/Cranium) ⭐ 599 | 🐛 10 | 🌐 C | 📅 2023-10-29 - Portable, header-only, feedforward artificial neural network library written in vanilla C99.
 * [Fido](https://github.com/FidoProject/Fido) ⭐ 464 | 🐛 15 | 🌐 C++ | 📅 2020-01-05 - Lightweight C++ machine learning library for embedded electronics and robotics.
 * [edge-agents (ForestHub)](https://github.com/ForestHubAI/edge-agents) ⭐ 107 | 🐛 1 | 🌐 TypeScript | 📅 2026-08-24 - Open-source (AGPL-3.0) 30 MB AI agent runtime for edge devices. Offline by default; GPIO/UART/MQTT as first-class nodes; local SLMs alongside cloud LLMs. Runs on Raspberry Pi, Jetson, STM32MP25.
@@ -273,24 +273,24 @@ Artificial Intelligence and Machine Learning
 
 Computer Vision
 
-* [Embedded SOD](https://github.com/symisc/sod) ⭐ 1,810 | 🐛 7 | 🌐 C | 📅 2023-10-20 - Embedded Computer Vision & Machine Learning Library (CPU Optimized & IoT Capable).
+* [Embedded SOD](https://github.com/symisc/sod) ⭐ 1,811 | 🐛 7 | 🌐 C | 📅 2023-10-20 - Embedded Computer Vision & Machine Learning Library (CPU Optimized & IoT Capable).
 * [QR-Image-embedded](https://github.com/swex/QR-Image-embedded) ⭐ 75 | 🐛 0 | 🌐 C | 📅 2020-01-15 - QR library fork for embedded systems.
 
 ## Cryptography
 
 ### General
 
-* [mbedTLS](https://github.com/Mbed-TLS/mbedtls) ⭐ 7,096 | 🐛 1,789 | 🌐 C | 📅 2026-11-26 - Open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API.
-* [tiny-AES-c](https://github.com/kokke/tiny-AES-c) ⭐ 5,031 | 🐛 35 | 🌐 C | 📅 2024-10-04 - Small portable AES128/192/256 in C.
-* 🔝[trezor-crypto](https://github.com/trezor/trezor-firmware/tree/master/crypto) ⭐ 1,875 | 🐛 797 | 🌐 C | 📅 2026-11-30 - Heavily optimized cryptography algorithms for embedded Devices.
-* [LibTomCrypt](https://github.com/libtom/libtomcrypt) ⭐ 1,807 | 🐛 58 | 🌐 C | 📅 2026-11-30 - Fairly comprehensive, modular and portable cryptographic toolkit that provides developers with a vast array of well known published block ciphers, one-way hash functions, chaining modes, pseudo-random number generators, public key cryptography and a plethora of other routines.
+* [mbedTLS](https://github.com/Mbed-TLS/mbedtls) ⭐ 7,099 | 🐛 1,792 | 🌐 C | 📅 2026-11-26 - Open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API.
+* [tiny-AES-c](https://github.com/kokke/tiny-AES-c) ⭐ 5,032 | 🐛 35 | 🌐 C | 📅 2024-10-04 - Small portable AES128/192/256 in C.
+* 🔝[trezor-crypto](https://github.com/trezor/trezor-firmware/tree/master/crypto) ⭐ 1,875 | 🐛 809 | 🌐 C | 📅 2026-12-02 - Heavily optimized cryptography algorithms for embedded Devices.
+* [LibTomCrypt](https://github.com/libtom/libtomcrypt) ⭐ 1,807 | 🐛 59 | 🌐 C | 📅 2026-12-02 - Fairly comprehensive, modular and portable cryptographic toolkit that provides developers with a vast array of well known published block ciphers, one-way hash functions, chaining modes, pseudo-random number generators, public key cryptography and a plethora of other routines.
 * [Monocypher](https://github.com/LoupVaillant/Monocypher) ⭐ 810 | 🐛 9 | 🌐 C | 📅 2026-11-29 - Easy to use, easy to deploy, auditable crypto library written in portable C.
 * [LibHydrogen](https://github.com/jedisct1/libhydrogen) ⭐ 799 | 🐛 0 | 🌐 C | 📅 2026-11-26 - Lightweight, secure, easy-to-use crypto library suitable for constrained environments.
 * [tlse](https://github.com/eduardsui/tlse) ⭐ 686 | 🐛 41 | 🌐 C | 📅 2026-11-25 - Single C file TLS 1.2/1.3 implementation, using tomcrypt as crypto library.
 * [tinycrypt](https://github.com/intel/tinycrypt) ⚠️ Archived - Library of cryptographic algorithms provides an implementation for constrained devices of a minimal set of standard cryptography primitives.
 * [trussed](https://github.com/trussed-dev/trussed) ⭐ 518 | 🐛 19 | 🌐 Rust | 📅 2026-11-20 - Minimal, modular way to write cryptographic applications on microcontroller platforms (Rust).
 * [arduinolibs](https://github.com/rweather/arduinolibs) ⭐ 478 | 🐛 38 | 🌐 C++ | 📅 2024-05-26 - Arduino Cryptography Library.
-* [wolfTPM](https://github.com/wolfSSL/wolfTPM) ⭐ 351 | 🐛 4 | 🌐 C | 📅 2026-11-30 - Highly portable TPM 2.0 library, designed for embedded use.
+* [wolfTPM](https://github.com/wolfSSL/wolfTPM) ⭐ 352 | 🐛 1 | 🌐 C | 📅 2026-12-01 - Highly portable TPM 2.0 library, designed for embedded use.
 * 🔝[liblithium](https://github.com/teslamotors/liblithium) ⭐ 330 | 🐛 1 | 🌐 C | 📅 2026-03-28 - Lightweight cryptography library that is portable by design. It requires only standard C99 and does not assume 8-bit addressability, making it suitable for use on some DSP architectures as well as mainstream architectures.
 * [poly1305-donna](https://github.com/floodyberry/poly1305-donna) ⭐ 123 | 🐛 6 | 🌐 C | 📅 2022-09-28 -  Implementations of a fast Message-Authentication Code (8 bit, 16 bit, 32 bit and 64 bit multiplies versions).
 * [µAES](https://github.com/polfosol/micro-AES) ⭐ 76 | 🐛 1 | 🌐 C | 📅 2026-04-29 - Lightweight, highly flexible, portable and ANSI-C compatible implementation of the AES encryption and block cipher modes.
@@ -301,7 +301,7 @@ Computer Vision
 
 ### Elliptic Curve Cryptography
 
-* [micro-ecc](https://github.com/kmackay/micro-ecc) ⭐ 1,446 | 🐛 2 | 🌐 C | 📅 2026-12-01 - ECDH and ECDSA for 8-bit, 32-bit, and 64-bit processors.
+* [micro-ecc](https://github.com/kmackay/micro-ecc) ⭐ 1,447 | 🐛 2 | 🌐 C | 📅 2026-12-01 - ECDH and ECDSA for 8-bit, 32-bit, and 64-bit processors.
 * [salty](https://github.com/ycrypto/salty) ⭐ 67 | 🐛 14 | 🌐 Rust | 📅 2026-03-24 - Ed25519 signatures with assembly optimizations for Cortex-M4 and Cortex-M33.
 * [libuecc](https://github.com/NeoRaider/libuecc) ⭐ 2 | 🐛 0 | 🌐 C | 📅 2025-09-12 - Very small generic-purpose Elliptic Curve Cryptography library compatible with Ed25519.
 * [c25519-and-ed25519](https://dlbeer.co.nz/oss/c25519.html) - Curve25519 and Ed25519 for low-memory systems (Curve25519 scalar multiplication uses less than half a kB of peak stack usage).
@@ -309,11 +309,11 @@ Computer Vision
 ### Random Number Generation
 
 * [pcg-c-basic](https://github.com/imneme/pcg-c-basic) ⭐ 460 | 🐛 18 | 🌐 C | 📅 2023-11-25 - Code provides a minimal implementation of one member of the PCG family of random number generators, which are fast, statistically excellent, and offer a number of useful features.
-* [pcg-c](https://github.com/imneme/pcg-c) ⭐ 430 | 🐛 10 | 🌐 C | 📅 2023-10-26 - Code provides an implementation of the PCG family of random number generators, which are fast, statistically excellent, and offer a number of useful features.
+* [pcg-c](https://github.com/imneme/pcg-c) ⭐ 431 | 🐛 10 | 🌐 C | 📅 2023-10-26 - Code provides an implementation of the PCG family of random number generators, which are fast, statistically excellent, and offer a number of useful features.
 
 ## OS
 
-* [LK kernel](https://github.com/littlekernel/lk) ⭐ 3,712 | 🐛 93 | 🌐 C | 📅 2026-12-01 - The Little Kernel Embedded Operating System is SMP-aware kernel designed for small systems ported to a variety of platforms and cpu architectures.
+* [LK kernel](https://github.com/littlekernel/lk) ⭐ 3,713 | 🐛 93 | 🌐 C | 📅 2026-12-02 - The Little Kernel Embedded Operating System is SMP-aware kernel designed for small systems ported to a variety of platforms and cpu architectures.
 * [QuarkTS](https://github.com/kmilo17pet/QuarkTS) ⭐ 357 | 🐛 4 | 🌐 C | 📅 2025-10-27 - OS for embedded applications that supports prioritized cooperative scheduling, time control, inter-task communications primitives, hierarchical state machines and CoRoutines.
 * [vanilla](https://github.com/strawberryhacker/vanilla) ⭐ 38 | 🐛 17 | 🌐 C | 📅 2020-10-17 - Bare metal ARM® Cortex®-M7 operating system.
 * [citrus](https://github.com/strawberryhacker/citrus) ⭐ 34 | 🐛 22 | 🌐 C | 📅 2021-01-20 - Bare metal ARM® Cortex®-A5 operating system.
@@ -322,17 +322,17 @@ Computer Vision
 
 ### RTOS
 
-* [Zephyr](https://github.com/zephyrproject-rtos/zephyr) ⭐ 17,225 | 🐛 5,058 | 🌐 C | 📅 2026-11-30 - New generation, scalable, optimized, secure RTOS for multiple hardware architectures.
-* [RT-Thread](https://github.com/RT-Thread/rt-thread) ⭐ 12,377 | 🐛 462 | 🌐 C | 📅 2026-12-01 - RT-Thread was born in 2006, it is an open source, neutral, and community-based real-time operating system (RTOS). RT-Thread has Standard version and Nano version. For resource-constrained microcontroller (MCU) systems, the NANO kernel version that requires only 3KB Flash and 1.2KB RAM memory resources can be tailored with easy-to-use tools; And for resource-rich IoT devices, RT-Thread can use the on-line software package management tool, together with system configuration tools, to achieve intuitive and rapid modular cutting, seamlessly import rich software packages, thus achieving complex functions like Android's graphical interface and touch sliding effects, smart voice interaction effects, and so on.
-* 🔝[FreeRTOS™](https://github.com/FreeRTOS/FreeRTOS) ⭐ 8,026 | 🐛 41 | 🌐 C | 📅 2026-12-01 - FreeRTOS.
-* [Tock Embedded OS](https://github.com/tock/tock) ⭐ 6,520 | 🐛 226 | 🌐 Rust | 📅 2026-12-01 - Embedded operating system designed for running multiple concurrent, mutually distrustful applications on low-memory and low-power microcontrollers *(Rust)*.
-* [RIOT](https://github.com/RIOT-OS/RIOT) ⭐ 5,848 | 🐛 941 | 🌐 C | 📅 2026-11-30 - Real-time multi-threading operating system that supports a range of devices that are typically found in the Internet of Things (IoT): 8-bit, 16-bit and 32-bit microcontrollers. RIOT is based on the following design principles: energy-efficiency, real-time capabilities, small memory footprint, modularity, and uniform API access, independent of the underlying hardware (this API offers partial POSIX compliance).
-* [Arm Mbed OS](https://github.com/ARMmbed/mbed-os) ⭐ 4,887 | 🐛 211 | 🌐 C | 📅 2024-10-08 - Platform operating system designed for the Internet of Things. It includes all the features you need to develop a connected product based on an Arm Cortex-M microcontroller, including security, connectivity, an RTOS and drivers for sensors and I/O devices.
-* [Apache NuttX](https://github.com/apache/incubator-nuttx) ⭐ 4,138 | 🐛 665 | 🌐 C | 📅 2026-12-01 - Apache NuttX is a mature, real-time embedded operating system (RTOS).
-* [Azure RTOS ThreadX](https://github.com/azure-rtos/threadx) ⭐ 3,577 | 🐛 77 | 🌐 C | 📅 2026-11-26 - Advanced real-time operating system (RTOS) designed specifically for deeply embedded applications.
-* [embox](https://github.com/embox/embox) ⭐ 1,606 | 🐛 209 | 🌐 C | 📅 2026-11-30 - Configurable RTOS designed for resource constrained and embedded systems. Embox main idea is using Linux software without Linux.
+* [Zephyr](https://github.com/zephyrproject-rtos/zephyr) ⭐ 17,237 | 🐛 5,125 | 🌐 C | 📅 2026-12-02 - New generation, scalable, optimized, secure RTOS for multiple hardware architectures.
+* [RT-Thread](https://github.com/RT-Thread/rt-thread) ⭐ 12,382 | 🐛 469 | 🌐 C | 📅 2026-12-01 - RT-Thread was born in 2006, it is an open source, neutral, and community-based real-time operating system (RTOS). RT-Thread has Standard version and Nano version. For resource-constrained microcontroller (MCU) systems, the NANO kernel version that requires only 3KB Flash and 1.2KB RAM memory resources can be tailored with easy-to-use tools; And for resource-rich IoT devices, RT-Thread can use the on-line software package management tool, together with system configuration tools, to achieve intuitive and rapid modular cutting, seamlessly import rich software packages, thus achieving complex functions like Android's graphical interface and touch sliding effects, smart voice interaction effects, and so on.
+* 🔝[FreeRTOS™](https://github.com/FreeRTOS/FreeRTOS) ⭐ 8,032 | 🐛 41 | 🌐 C | 📅 2026-12-01 - FreeRTOS.
+* [Tock Embedded OS](https://github.com/tock/tock) ⭐ 6,521 | 🐛 230 | 🌐 Rust | 📅 2026-12-01 - Embedded operating system designed for running multiple concurrent, mutually distrustful applications on low-memory and low-power microcontrollers *(Rust)*.
+* [RIOT](https://github.com/RIOT-OS/RIOT) ⭐ 5,848 | 🐛 942 | 🌐 C | 📅 2026-12-02 - Real-time multi-threading operating system that supports a range of devices that are typically found in the Internet of Things (IoT): 8-bit, 16-bit and 32-bit microcontrollers. RIOT is based on the following design principles: energy-efficiency, real-time capabilities, small memory footprint, modularity, and uniform API access, independent of the underlying hardware (this API offers partial POSIX compliance).
+* [Arm Mbed OS](https://github.com/ARMmbed/mbed-os) ⭐ 4,888 | 🐛 211 | 🌐 C | 📅 2024-10-08 - Platform operating system designed for the Internet of Things. It includes all the features you need to develop a connected product based on an Arm Cortex-M microcontroller, including security, connectivity, an RTOS and drivers for sensors and I/O devices.
+* [Apache NuttX](https://github.com/apache/incubator-nuttx) ⭐ 4,141 | 🐛 660 | 🌐 C | 📅 2026-12-02 - Apache NuttX is a mature, real-time embedded operating system (RTOS).
+* [Azure RTOS ThreadX](https://github.com/azure-rtos/threadx) ⭐ 3,578 | 🐛 69 | 🌐 C | 📅 2026-12-01 - Advanced real-time operating system (RTOS) designed specifically for deeply embedded applications.
+* [embox](https://github.com/embox/embox) ⭐ 1,606 | 🐛 208 | 🌐 C | 📅 2026-12-02 - Configurable RTOS designed for resource constrained and embedded systems. Embox main idea is using Linux software without Linux.
 * [QP/C](https://github.com/QuantumLeaps/qpc) ⭐ 1,410 | 🐛 4 | 🌐 C | 📅 2026-11-28 - Real-time embedded framework/RTOS for embedded systems based on active objects (actors) and hierarchical state machines (FuSa, MISRA-C 2023 compliance).
-* [µC/OS-III](https://github.com/weston-embedded/uC-OS3) ⭐ 1,103 | 🐛 4 | 🌐 C | 📅 2026-07-15 - Preemptive, highly portable, and scalable real-time kernel. Designed for ease of use on a huge number of CPU architectures.
+* [µC/OS-III](https://github.com/weston-embedded/uC-OS3) ⭐ 1,104 | 🐛 4 | 🌐 C | 📅 2026-07-15 - Preemptive, highly portable, and scalable real-time kernel. Designed for ease of use on a huge number of CPU architectures.
 * [MuditaOS](https://github.com/mudita/MuditaOS) ⭐ 952 | 🐛 68 | 🌐 C | 📅 2026-06-13 - Mobile operating system based on FreeRTOS optimized for E Ink displays - developed for Mudita Pure minimalist phone.
 * [ChibiOS/RT](https://github.com/ChibiOS/ChibiOS) ⭐ 874 | 🐛 8 | 🌐 C | 📅 2026-05-31 - Compact and fast real-time operating system supporting multiple architectures designed for embedded applications on microcontrollers of 8-, 16-, and 32-bits.
 * [µC/OS-II](https://github.com/weston-embedded/uC-OS2) ⭐ 746 | 🐛 3 | 🌐 C | 📅 2023-01-05 - Preemptive, highly portable, and scalable real-time kernels. Designed for ease of use on a huge number of CPU architectures.
@@ -345,9 +345,9 @@ Computer Vision
 
 ### Event based scheduler
 
-* [vsf](https://github.com/vsfteam/vsf) ⭐ 342 | 🐛 1 | 🌐 C | 📅 2026-11-30 - Versaloon Software Framework - a tiny preemptive-capable event-driven incremental software framework for Embedded Systems.
-* [lwevt](https://github.com/MaJerle/lwevt) ⭐ 202 | 🐛 0 | 🌐 C | 📅 2026-11-29 - Lightweight event management system for embedded systems.
-* [uevloop](https://github.com/andsmedeiros/uevloop) ⭐ 119 | 🐛 1 | 🌐 C | 📅 2026-11-04 - Fast and lightweight event loop for embedded platforms.
+* [vsf](https://github.com/vsfteam/vsf) ⭐ 343 | 🐛 1 | 🌐 C | 📅 2026-12-02 - Versaloon Software Framework - a tiny preemptive-capable event-driven incremental software framework for Embedded Systems.
+* [lwevt](https://github.com/MaJerle/lwevt) ⭐ 203 | 🐛 0 | 🌐 C | 📅 2026-11-29 - Lightweight event management system for embedded systems.
+* [uevloop](https://github.com/andsmedeiros/uevloop) ⭐ 120 | 🐛 1 | 🌐 C | 📅 2026-11-04 - Fast and lightweight event loop for embedded platforms.
 * [async](https://github.com/eerimoq/async) ⭐ 34 | 🐛 0 | 🌐 C | 📅 2022-11-07 - Asynchronous framework in C for systems where low memory usage is important.
 * [EventOS](https://github.com/natnqweb/EventOS) ⭐ 9 | 🐛 0 | 🌐 C | 📅 2023-11-26 - Event based system designed for Arduino Framework.
 * [Protothreads](http://dunkels.com/adam/pt/) - Provide linear code execution for event-driven systems implemented in C designed for severely memory constrained systems, such as small embedded systems or wireless sensor network nodes.
@@ -374,11 +374,11 @@ Computer Vision
 
 ### printf
 
-* [fmt](https://github.com/fmtlib/fmt) ⭐ 25,994 | 🐛 14 | 🌐 C++ | 📅 2026-11-30 - Modern formatting library providing a fast and safe alternative to C stdio and C++ iostreams.
-* [tiny-printf](https://github.com/mpaland/printf) ⭐ 3,080 | 🐛 0 | 🌐 C++ | 📅 2026-11-30 - Tiny, fast, non-dependent and fully loaded printf implementation for embedded systems. Extensive test suite passing.
-* [nanoprintf](https://github.com/charlesnicholson/nanoprintf) ⭐ 859 | 🐛 7 | 🌐 C++ | 📅 2026-09-25 - The smallest public printf implementation for its feature set.
-* [tiny-printf new](https://github.com/eyalroz/printf) ⭐ 650 | 🐛 21 | 🌐 C | 📅 2026-11-24 - Enhanced and maintained fork of `tiny-printf`. Tiny, fast(ish), self-contained and fully loaded printf, sprinf etc.
-* [lwprintf](https://github.com/MaJerle/lwprintf) ⭐ 350 | 🐛 5 | 🌐 C | 📅 2026-11-29 - Lightweight printf library optimized for embedded systems.
+* [fmt](https://github.com/fmtlib/fmt) ⭐ 26,008 | 🐛 15 | 🌐 C++ | 📅 2026-12-01 - Modern formatting library providing a fast and safe alternative to C stdio and C++ iostreams.
+* [tiny-printf](https://github.com/mpaland/printf) ⭐ 3,082 | 🐛 0 | 🌐 C++ | 📅 2026-11-30 - Tiny, fast, non-dependent and fully loaded printf implementation for embedded systems. Extensive test suite passing.
+* [nanoprintf](https://github.com/charlesnicholson/nanoprintf) ⭐ 861 | 🐛 7 | 🌐 C++ | 📅 2026-09-25 - The smallest public printf implementation for its feature set.
+* [tiny-printf new](https://github.com/eyalroz/printf) ⭐ 651 | 🐛 21 | 🌐 C | 📅 2026-11-24 - Enhanced and maintained fork of `tiny-printf`. Tiny, fast(ish), self-contained and fully loaded printf, sprinf etc.
+* [lwprintf](https://github.com/MaJerle/lwprintf) ⭐ 351 | 🐛 5 | 🌐 C | 📅 2026-11-29 - Lightweight printf library optimized for embedded systems.
 * [tinyprintf](https://github.com/cjlano/tinyprintf) ⭐ 256 | 🐛 8 | 🌐 C | 📅 2023-10-29 - Tiny printf and sprintf library for small embedded systems.
 * [emio](https://github.com/Viatorus/emio) ⭐ 189 | 🐛 16 | 🌐 C++ | 📅 2026-08-26 - Very small binary footprint std::format like formatting using C++20.
 * [xprintf-fp](https://github.com/MarioViara/xprintfc) ⭐ 72 | 🐛 1 | 🌐 C | 📅 2022-11-28 - Printf for embedded system with floating point support.
@@ -394,22 +394,22 @@ Computer Vision
 
 ### Logging
 
-* [spdlog](https://github.com/gabime/spdlog) ⭐ 29,864 | 🐛 57 | 🌐 C++ | 📅 2026-11-28 - Very fast, header-only/compiled, C++ logging library.
-* [EasyLogger](https://github.com/armink/EasyLogger) ⭐ 4,820 | 🐛 80 | 🌐 C | 📅 2026-11-05 - Ultra-lightweight (ROM<1.6K, RAM<0.3k), high-performance C/C++ log library.
-* [trice](https://github.com/rokath/trice) ⭐ 1,037 | 🐛 5 | 🌐 Go | 📅 2026-11-30 - Super fast and tiny embedded device C printf-like trace code (works also inside interrupts) and real-time PC logging (trace ID visualization).
-* [elog](https://github.com/martinribelotta/elog) ⭐ 47 | 🐛 0 | 🌐 C | 📅 2026-05-18 - Log system is thinked for embedded systems with mininmal resource utilization. The log system is designed to minimize memory compsumition in flash or RAM, enable an eficient in-ram loggin buffer with very efficient storage.
+* [spdlog](https://github.com/gabime/spdlog) ⭐ 29,883 | 🐛 54 | 🌐 C++ | 📅 2026-11-28 - Very fast, header-only/compiled, C++ logging library.
+* [EasyLogger](https://github.com/armink/EasyLogger) ⭐ 4,824 | 🐛 80 | 🌐 C | 📅 2026-11-05 - Ultra-lightweight (ROM<1.6K, RAM<0.3k), high-performance C/C++ log library.
+* [trice](https://github.com/rokath/trice) ⭐ 1,038 | 🐛 7 | 🌐 Go | 📅 2026-12-01 - Super fast and tiny embedded device C printf-like trace code (works also inside interrupts) and real-time PC logging (trace ID visualization).
+* [elog](https://github.com/martinribelotta/elog) ⭐ 48 | 🐛 0 | 🌐 C | 📅 2026-05-18 - Log system is thinked for embedded systems with mininmal resource utilization. The log system is designed to minimize memory compsumition in flash or RAM, enable an eficient in-ram loggin buffer with very efficient storage.
 * [embedded-log](https://github.com/to9/embedded-log) ⭐ 27 | 🐛 1 | 🌐 C | 📅 2023-11-23 - Small and beautiful embedded log library for mcu.
 * [embedded-diagnostic-logger](https://github.com/binarymaker/embedded-diagnostic-logger) ⭐ 10 | 🐛 1 | 🌐 C | 📅 2020-01-14 - Lightweight logger framework for small microcontroller based projects. Multilevel log and token based string transfer.
 
 ## GUI
 
-* [lvgl](https://github.com/lvgl/lvgl) ⭐ 25,291 | 🐛 227 | 🌐 C | 📅 2026-12-01 - Powerful and easy-to-use embedded GUI with many widgets, advanced visual effects (opacity, antialiasing, animations) and low memory requirements (16K RAM, 64K Flash).
-* 🔝[u8g2](https://github.com/olikraus/u8g2) ⭐ 6,779 | 🐛 290 | 🌐 C | 📅 2026-11-22 - U8glib library for monochrome displays, version 2.
-* [LovyanGFX](https://github.com/lovyan03/LovyanGFX/) ⭐ 1,825 | 🐛 16 | 🌐 C | 📅 2026-12-01 - Display (LCD / OLED / EPD) graphics library (for ESP32 SPI, I2C, 8bitParallel / ESP8266 SPI, I2C / RP2040 SPI / ATSAMD51 SPI and more).
+* [lvgl](https://github.com/lvgl/lvgl) ⭐ 25,313 | 🐛 231 | 🌐 C | 📅 2026-12-02 - Powerful and easy-to-use embedded GUI with many widgets, advanced visual effects (opacity, antialiasing, animations) and low memory requirements (16K RAM, 64K Flash).
+* 🔝[u8g2](https://github.com/olikraus/u8g2) ⭐ 6,781 | 🐛 290 | 🌐 C | 📅 2026-11-22 - U8glib library for monochrome displays, version 2.
+* [LovyanGFX](https://github.com/lovyan03/LovyanGFX/) ⭐ 1,825 | 🐛 15 | 🌐 C | 📅 2026-12-01 - Display (LCD / OLED / EPD) graphics library (for ESP32 SPI, I2C, 8bitParallel / ESP8266 SPI, I2C / RP2040 SPI / ATSAMD51 SPI and more).
 * [UGUI (µGUI)](https://github.com/achimdoebler/UGUI) ⭐ 1,398 | 🐛 43 | 🌐 C | 📅 2023-10-29 - A graphic library. It supports color, grayscale, monochrome and multiple displays, touch screen, windows and objects, basic geometric primitives, fonts, console. There is no required dynamic allocation and memory for screen buffer. Documentation available on [developer's website](https://embeddedlightning.com/download/%c2%b5gui-v0-3/).
 * [Embedded-graphics](https://github.com/embedded-graphics/embedded-graphics) ⭐ 1,356 | 🐛 90 | 🌐 Rust | 📅 2026-09-26 - 2D graphics library that is focused on memory constrained embedded devices to draw graphics without using any buffers (Rust).
 * [HAGL](https://github.com/tuupola/hagl) ⭐ 480 | 🐛 19 | 🌐 C | 📅 2026-10-12 - Lightweight Hardware Agnostic Graphics Library for embedded devices. It supports basic geometric primitives, bitmaps, blitting, fixed width fonts. Library tries to stay lightweight but targets reasonably powerful microchips such as ESP32. There is no dynamic allocation.
-* [GUIX](https://github.com/azure-rtos/guix) ⭐ 409 | 🐛 44 | 🌐 C | 📅 2026-11-30 - Provides a complete, embedded graphical user interface (GUI) library and design environment, facilitating the creation and maintenance of all graphical elements needed by your device.
+* [GUIX](https://github.com/azure-rtos/guix) ⭐ 409 | 🐛 46 | 🌐 C | 📅 2026-12-01 - Provides a complete, embedded graphical user interface (GUI) library and design environment, facilitating the creation and maintenance of all graphical elements needed by your device.
 * [EasyGUI](https://github.com/MaJerle/EasyGUI) ⭐ 185 | 🐛 2 | 🌐 C | 📅 2021-11-25 - EasyGUI for embedded systems (highly optimized for STM32).
 * [MakiseGUI](https://github.com/SL-RU/MakiseGUI) ⭐ 135 | 🐛 6 | 🌐 C | 📅 2021-05-07 - Graphics and GUI library for embed systems.
 * [eGUI](https://github.com/NXPmicro/eGUI) ⭐ 84 | 🐛 6 | 🌐 C | 📅 2017-12-11 - An eGUI embedded graphic library.
@@ -425,7 +425,7 @@ Computer Vision
 
 ### GUI editors
 
-* [walv](https://github.com/kaiakz/walv) ⭐ 116 | 🐛 9 | 🌐 HTML | 📅 2020-07-12 - Online, WYSIWYG GUI designer for LittlevGL. Cross-platform supported(Even Android and IOS).
+* [walv](https://github.com/kaiakz/walv) ⚠️ Archived - Online, WYSIWYG GUI designer for LittlevGL. Cross-platform supported(Even Android and IOS).
 * [lv\_gui\_designer](https://github.com/kaiakz/lv_gui_designer) ⚠️ Archived - Drag-and-drop, simple GUI designer built with LittlevGL.
 
 ### Font utils
@@ -453,7 +453,7 @@ Computer Vision
 
 ### USB
 
-* [tinyusb](https://github.com/hathach/tinyusb) ⭐ 7,308 | 🐛 385 | 🌐 C | 📅 2026-11-29 - Cross-platform USB stack for embedded system.
+* [tinyusb](https://github.com/hathach/tinyusb) ⭐ 7,314 | 🐛 385 | 🌐 C | 📅 2026-12-01 - Cross-platform USB stack for embedded system.
 * [libusb\_stm32](https://github.com/dmitrystu/libusb_stm32) ⭐ 832 | 🐛 29 | 🌐 C | 📅 2025-10-06 - Lightweight USB device Stack for STM32 microcontrollers.
 * [CherryUSB](https://github.com/CherryUSB) - Tiny, beautiful and portable USB host and device stack for embedded system with USB.
 
@@ -463,13 +463,13 @@ Computer Vision
 
 ### CAN bus
 
-* [CanBoot](https://github.com/Arksine/CanBoot) ⭐ 687 | 🐛 83 | 🌐 C | 📅 2026-10-01 -  Can Bootloader for MCUs (Currently lpc176x, stm32 and rp2040 MCUs are supported).
+* [CanBoot](https://github.com/Arksine/CanBoot) ⭐ 688 | 🐛 83 | 🌐 C | 📅 2026-10-01 -  Can Bootloader for MCUs (Currently lpc176x, stm32 and rp2040 MCUs are supported).
 * [libcanard](https://github.com/UAVCAN/libcanard) ⭐ 457 | 🐛 1 | 🌐 C | 📅 2026-10-21 - Compact implementation of the UAVCAN/CAN protocol in C for high-integrity real-time embedded systems.
 * [Canbus-Message](https://github.com/ReFil/Canbus-Message) ⭐ 2 | 🐛 0 | 🌐 C++ | 📅 2021-03-05 - CAN message assembly and disassembly library for teensy & stm32.
 
 ### Sensors
 
-* [stm32-async-1wire](https://github.com/a5021/stm32-async-1wire) ⭐ 12 | 🐛 0 | 🌐 C | 📅 2026-11-28 - Non-blocking, register-level 1-Wire master for STM32 (DS18B20 temperature driver on top). Hardware-timed (TIM1+DMA, DMAMUX on G0), interrupt-free, RTOS-agnostic; header-only backends for STM32F1/F0/G0; hardware-validated on Blue Pill (F103) and STM32G031; strong-pull-up parasite powering; released v1.6.1.
+* [stm32-async-1wire](https://github.com/a5021/stm32-async-1wire) ⭐ 12 | 🐛 1 | 🌐 C | 📅 2026-12-01 - Non-blocking, register-level 1-Wire master for STM32 (DS18B20 temperature driver on top). Hardware-timed (TIM1+DMA, DMAMUX on G0), interrupt-free, RTOS-agnostic; header-only backends for STM32F1/F0/G0; hardware-validated on Blue Pill (F103) and STM32G031; strong-pull-up parasite powering; released v1.6.1.
 * [ErdiLRF](https://github.com/ErdiTech/ErdiLRF) ⭐ 1 | 🐛 0 | 🌐 C++ | 📅 2026-12-01 - Arduino/PlatformIO (C++) driver for ERDI 905 nm UART laser rangefinder modules, covering the `55 AA` command/response and `5C` free-running frame families.
 
 ## Others
@@ -480,19 +480,19 @@ Computer Vision
 
 ### Bootloaders
 
-* [mcuboot](https://github.com/mcu-tools/mcuboot) ⭐ 2,219 | 🐛 110 | 🌐 C | 📅 2026-11-27 - Secure boot for 32-bit Microcontrollers.
-* [OpenBLT](https://github.com/feaser/openblt) ⭐ 993 | 🐛 1 | 🌐 C | 📅 2026-12-01 - Open source bootloader for STM32, XMC, HCS12 and other microcontroller targets. It supports communication interfaces such as: RS232, CAN, USB, TCP/IP and it ships with the easy-to-use [MicroBoot](https://www.feaser.com/openblt/doku.php?id=manual:microboot) PC tool for initiating and monitoring the firmware update. Performing firmware updates directly from an SD-card is also supported.
-* [wolfBoot](https://github.com/wolfSSL/wolfBoot) ⭐ 542 | 🐛 23 | 🌐 C | 📅 2026-12-01 - Portable, OS-agnostic, secure bootloader for microcontrollers, supporting firmware authentication and firmware update mechanisms.
+* [mcuboot](https://github.com/mcu-tools/mcuboot) ⭐ 2,221 | 🐛 103 | 🌐 C | 📅 2026-12-02 - Secure boot for 32-bit Microcontrollers.
+* [OpenBLT](https://github.com/feaser/openblt) ⭐ 995 | 🐛 0 | 🌐 C | 📅 2026-12-02 - Open source bootloader for STM32, XMC, HCS12 and other microcontroller targets. It supports communication interfaces such as: RS232, CAN, USB, TCP/IP and it ships with the easy-to-use [MicroBoot](https://www.feaser.com/openblt/doku.php?id=manual:microboot) PC tool for initiating and monitoring the firmware update. Performing firmware updates directly from an SD-card is also supported.
+* [wolfBoot](https://github.com/wolfSSL/wolfBoot) ⭐ 543 | 🐛 24 | 🌐 C | 📅 2026-12-01 - Portable, OS-agnostic, secure bootloader for microcontrollers, supporting firmware authentication and firmware update mechanisms.
 * [TinyUF2](https://github.com/adafruit/tinyuf2) ⭐ 485 | 🐛 55 | 🌐 C | 📅 2026-11-26 - Bootloader based on TinyUSB for embedded devices such as ESP32, STM32 and iMX RT10xx.
 
 ### Firmware updates
 
-* [SWupdate](https://github.com/sbabic/swupdate) ⭐ 1,913 | 🐛 11 | 🌐 C | 📅 2026-11-30 - Software Update for Embedded Linux Devices to update system in field. SWUpdate supports local and OTA updates, multiple update strategies and it is designed with security in mind.
+* [SWupdate](https://github.com/sbabic/swupdate) ⭐ 1,913 | 🐛 11 | 🌐 C | 📅 2026-12-02 - Software Update for Embedded Linux Devices to update system in field. SWUpdate supports local and OTA updates, multiple update strategies and it is designed with security in mind.
 * [UF2](https://github.com/microsoft/uf2) ⭐ 1,048 | 🐛 25 | 🌐 JavaScript | 📅 2026-11-10 - USB Flashing Format specification for flashing microcontrollers over MSC (Mass Storage Class; aka removable flash drive).
 
 ### Touch Screen
 
-* [tslib](https://github.com/libts/tslib) ⭐ 678 | 🐛 43 | 🌐 C | 📅 2026-11-01 - Touchscreen access library.
+* [tslib](https://github.com/libts/tslib) ⭐ 680 | 🐛 44 | 🌐 C | 📅 2026-11-01 - Touchscreen access library.
 
 ### Time Management Libs
 
@@ -505,8 +505,8 @@ Computer Vision
 
 ## Compilers
 
-* [TinyGo](https://github.com/tinygo-org/tinygo) ⭐ 17,960 | 🐛 566 | 🌐 Go | 📅 2026-12-01 - Go compiler for small things: Microcontrollers, WebAssembly (WASM/WASI), and command-line tools (Based on LLVM).
-* [chibicc](https://github.com/rui314/chibicc) ⭐ 12,017 | 🐛 133 | 🌐 C | 📅 2023-10-30 - Yet another small C compiler that implements most C11 features.
+* [TinyGo](https://github.com/tinygo-org/tinygo) ⭐ 18,084 | 🐛 543 | 🌐 Go | 📅 2026-12-02 - Go compiler for small things: Microcontrollers, WebAssembly (WASM/WASI), and command-line tools (Based on LLVM).
+* [chibicc](https://github.com/rui314/chibicc) ⭐ 12,021 | 🐛 133 | 🌐 C | 📅 2023-10-30 - Yet another small C compiler that implements most C11 features.
 * [lcc](https://github.com/drh/lcc) ⭐ 2,641 | 🐛 44 | 🌐 C | 📅 2024-10-06 - Retargetable ANSI C Compiler (fork for [ULP in ESP32](https://github.com/jasonful/lcc) ⭐ 99 | 🐛 3 | 🌐 C | 📅 2021-05-29).
 * [pcc](http://pcc.ludd.ltu.se/) - Portable C Compiler ([mirror](https://github.com/IanHarvey/pcc) ⭐ 137 | 🐛 4 | 🌐 C | 📅 2024-08-01).
 * [rvcc](https://github.com/mausimus/rvcc) ⭐ 102 | 🐛 0 | 🌐 C | 📅 2024-05-01 - Bootstrapped C compiler for 32-bit RISC-V and ARM ISAs (generates executable Linux ELF binaries for RV32IM and ARMv7).
@@ -515,9 +515,9 @@ Computer Vision
 
 ## Uncategorized
 
-* [incbin](https://github.com/graphitemaster/incbin) ⭐ 1,193 | 🐛 11 | 🌐 C | 📅 2025-05-26 - One-header library for compile-time embedding binary and textual files.
-* [modm](https://github.com/modm-io/modm) ⭐ 1,001 | 🐛 40 | 🌐 C++ | 📅 2026-11-29 - Barebone embedded C++20 library generator for AVR, SAM and ARM Cortex-M Microcontrollers (supported 3534 devices).
-* [Apache NuttX Apps](https://github.com/apache/incubator-nuttx-apps) ⭐ 477 | 🐛 60 | 🌐 C | 📅 2026-12-01 - Collection of tools, shells, network utilities, libraries, interpreters and can be used with the NuttX RTOS.
+* [incbin](https://github.com/graphitemaster/incbin) ⭐ 1,195 | 🐛 11 | 🌐 C | 📅 2025-05-26 - One-header library for compile-time embedding binary and textual files.
+* [modm](https://github.com/modm-io/modm) ⭐ 1,002 | 🐛 40 | 🌐 C++ | 📅 2026-11-29 - Barebone embedded C++20 library generator for AVR, SAM and ARM Cortex-M Microcontrollers (supported 3534 devices).
+* [Apache NuttX Apps](https://github.com/apache/incubator-nuttx-apps) ⭐ 479 | 🐛 60 | 🌐 C | 📅 2026-12-02 - Collection of tools, shells, network utilities, libraries, interpreters and can be used with the NuttX RTOS.
 * [WTX](https://github.com/c410-f3r/wtx) ⭐ 407 | 🐛 5 | 🌐 Rust | 📅 2026-11-26 - A set of web-oriented tools.
 * [cembed](https://github.com/rxi/cembed) ⭐ 129 | 🐛 1 | 🌐 C | 📅 2024-04-07 - Small utility for embedding files in a C header.
 
@@ -555,4 +555,4 @@ Please follow [this](https://github.com/iDoka/awesome-embedded-software) root-re
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
